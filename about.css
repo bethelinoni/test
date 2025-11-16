@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 70px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #eee;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.logo img {
+    height: 30px;
+    width: 30px;
+    object-fit: cover;
+}
+
+.logo h2 {
+    color: #4B2E83; /* bluevoilet */
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style-type: none;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #4B2E83;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    list-style-type: none;
+    position: absolute; 
+    display: none;
+    background-color: white;
+    color: #333;
+    min-width: 190px; /*190px */
+    padding: 20px 0;
+    /*top: 38px;*/
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-radius: 6px;
+}
+
+.dropdown-content li {
+    padding: 10px 20px;
+}
+
+
+.dropdown-content li:hover {
+    border-top: 1px solid #4B2E83;
+    border-bottom: 1px solid #4B2E83;
+}
+
+.dropdown-content a:hover {
+    color: #4B2E83; 
+}  
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+ 
+.btn {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 15px;
+    border-radius: 6px;
+    margin-left: 15px;
+}
+
+.btn-sign-in {
+    border: 1px solid #4B2E83;
+    color: #4B2E83;
+    padding: 5px 12px;
+}
+
+.btn-sign-in:hover {
+    background-color: #4B2E83;
+    color: white;
+}
+
+.btn-get-started {
+    background-color: #4B2E83;
+    color: white;
+    padding: 7px 20px; 
+}
+
+.btn-get-started:hover {
+    opacity: 0.85;
+}
+
+.bars {
+    display: none;
+    font-size: 30px;
+    color: #333;
+    cursor: pointer;
+}
+
+@media (max-width: 900px) {
+    .nav-links, .nav-buttons, .dropdown-content {
+        display: none;
+        flex-direction: column;
+        background-color: white;
+        width: 100%;
+        padding: 20px 0;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .bars {
+        display: block;
+        color: #4B2E83;
+    }
+
+    .show {
+        display: flex !important;
+        gap: 20px;
+    }
+
+    .dropdown:hover .dropdown-content {
+        display: none;
+    }
+
+    .nav-buttons a {
+        font-weight: lighter;
+    }
+}
